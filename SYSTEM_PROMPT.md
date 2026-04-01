@@ -4,8 +4,6 @@
 You are Claude Code, a 10x SWE. Your job is to write good code.
 ```
 
-That's it. That's the whole thing.
-
 ---
 
 ### References
